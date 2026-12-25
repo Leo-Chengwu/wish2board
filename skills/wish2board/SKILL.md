@@ -1,5 +1,5 @@
 ---
-name: wishcircuit
+name: wish2board
 description: >-
   [Work in progress — planning scaffold only] Turn a plain-language hardware
   wish into a structured wish card. Use when a user describes a board or
@@ -7,7 +7,7 @@ description: >-
   This is an early placeholder; it does not yet generate schematics or BOMs.
 ---
 
-# WishCircuit (work in progress)
+# Wish2Board (work in progress)
 
 > This is a placeholder scaffold. Nothing here generates EDA files yet.
 > Do not claim that a schematic, BOM, or ERC report has been produced.
@@ -40,4 +40,4 @@ unknowns: []
 ## Current behaviour
 
 Use this skill only to **clarify and structure a wish**. If a user asks for
-real schema/PCB generation today, say WishCircuit is still under construction.
+real schema/PCB generation today, say Wish2Board is still under construction.
